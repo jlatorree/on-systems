@@ -33,11 +33,11 @@ Y una diferencia importante con otros skills de marco: **este dominio no es una 
 
 - **Los diez arquetipos de sistemas**, cada uno con su síntoma de alerta temprana y dónde está el apalancamiento, reconciliados con las ocho trampas de Meadows.
 - **Los tres niveles de explicación**: eventos, patrones y estructura, y la postura que produce cada uno.
-- **Las cuatro herramientas de modelos mentales**: teoría declarada frente a teoría en uso, saltos de abstracción, la columna izquierda, y el equilibrio entre indagación y alegato.
+- **Las cuatro herramientas de modelos mentales**: Espoused Theory frente a Theory-in-Use, Leaps of Abstraction, The Left-Hand Column, y Balancing Inquiry and Advocacy.
 
-**De la tradición crítica**, incrustado donde corresponde en vez de como sección aparte: la crítica de frontera de Ulrich y Midgley y las doce preguntas de Critical Systems Heuristics (CSH) en el bloque de frontera; CATWOE de Checkland en el de actores.
+**De la tradición crítica**, incrustado donde corresponde en vez de como sección aparte: el Boundary Critique de Ulrich y Midgley y las doce preguntas de Critical Systems Heuristics (CSH) en el bloque de frontera; CATWOE (Customers, Actors, Transformation, Worldview, Owners, Environmental constraints) de Checkland en el de actores.
 
-El skill usa las **versiones vigentes** de los marcos, no las publicadas primero. Cynefin va con el dominio aporético y las zonas liminales que Snowden incorporó desde 2021, no con los cinco dominios clásicos. La matriz de Stacey se usa solo como aparato de conversación, porque Stacey mismo la repudió. Y los puntos de apalancamiento incluyen el agrupamiento en cuatro dominios de Abson y colegas (2017), atribuido a ellos y no a Meadows.
+El skill usa las **versiones vigentes** de los marcos, no las publicadas primero. Cynefin va con el dominio aporético y las zonas liminales que Snowden incorporó desde 2021, no con los cinco dominios clásicos. La Certainty/Agreement Matrix se usa solo como aparato de conversación, porque Stacey mismo la repudió. Y los puntos de apalancamiento incluyen el agrupamiento en cuatro dominios de Abson y colegas (2017), atribuido a ellos y no a Meadows.
 
 ## Estructura del proyecto
 
@@ -58,31 +58,20 @@ on-systems/
 
 ## Cómo estructura el entregable
 
-En vez de un documento monolítico que crece sin control, el skill construye el análisis en secciones separadas dentro de la carpeta de trabajo del usuario, una por cada módulo que hay que decidir. Estos son los doce, con lo que contiene cada uno:
+En vez de un documento monolítico que crece sin control, el skill construye el análisis en secciones separadas dentro de la carpeta de trabajo del usuario, una por cada módulo que hay que decidir. Estos son los diez, más dos anexos, con lo mínimo de cada uno; el detalle completo y el criterio de calidad de cada sección viven en `references/entregable.md`:
 
-- **Propósito de la intervención: por qué y para qué.** Por qué intervenir ahora, qué pasa si no se hace nada, **quién se beneficia del statu quo**, y qué se busca lograr. La pregunta incómoda del principio existe porque muchos sistemas persisten a pesar de ser dañinos precisamente porque le sirven a alguien.
-
-- **Frontera del sistema y juicios de frontera.** Qué queda dentro y qué fuera, qué entra y qué sale, y sobre todo la crítica: quién se beneficia de que la frontera esté donde está, a quién margina ese encuadre, y cómo cambiaría el análisis si se corriera. Va temprano porque quien define la frontera define qué cuenta como relevante.
-
-- **Actores, poder y perspectivas.** Quiénes son, cuánto poder tienen, qué postura tienen frente al cambio, y cómo se ve el sistema desde donde está cada uno: qué problema creen que hay, qué los premian por hacer, qué información les llega y cuándo. La prueba de calidad es si alguien puede leer la sección y entender por qué el actor más "problemático" del sistema se comporta razonablemente desde su posición.
-
-- **Comportamiento del sistema en el tiempo.** Qué viene pasando, con datos donde los haya: las curvas, los puntos donde cambiaron de dirección, y qué se intentó antes y qué pasó después de cada intento. Va antes de teorizar la estructura, porque la memoria de la gente sobre el comportamiento pasado es sistemáticamente poco confiable.
-
-- **Estructura del sistema: stocks, flujos, ciclos y retrasos.** El mapa de causa y efecto con sus ciclos etiquetados como reforzadores o balanceadores y sus retrasos marcados, más la historia que ese mapa cuenta. Cada flecha va marcada como observada, inferida o supuesta, porque una relación causal afirmada sin respaldo no queda contenida: se propaga hasta la intervención.
-
-- **Modelos mentales y supuestos que sostienen el sistema.** Qué se da por sentado, qué no se puede decir en voz alta, qué teorías declaradas contradicen las teorías en uso. Un modelo mental bien escrito incomoda un poco a quien lo lee y le suena cierto igual.
-
-- **Puntos de apalancamiento.** Los candidatos ubicados en la lista de los doce con su número y su nivel, la dirección explícita en la que se empuja y por qué no la contraria, qué se intentó antes y en qué nivel caía, y la elección con su renuncia declarada. El hallazgo más común de este módulo es descubrir que todos los intentos previos fueron ajustes de parámetro.
-
-- **Intervenciones y experimentos.** Qué se prueba, a qué escala, quién lo hace, en qué plazo, y qué se espera observar si funciona. En un sistema complejo se sondea antes de decidir, así que una intervención que no se puede probar en pequeño necesita justificar por qué.
-
-- **Consecuencias no deseadas y riesgos.** Efectos de segundo y tercer orden, quién resulta afectado de formas no buscadas, qué se rompe bajo escenarios adversos, y qué arquetipo podría estar reproduciendo la propia intervención. Este módulo tiene que haber matado o modificado al menos una intervención, o no se hizo en serio.
-
-- **Indicadores, señales y protocolo de adaptación.** Qué se mira, con qué frecuencia y quién, separando señales tempranas de indicadores de resultado. Y qué observación gatillaría revisar qué sección.
-
-- **Métodos aplicados** *(anexo)*. Qué método se usó en cada bloque, por qué ese, qué produjo, y qué habría hecho falta para usar el que no se pudo. Incluye los talleres corridos y lo que volvió de ellos.
-
-- **Arquetipos identificados** *(anexo)*. Cada arquetipo con su razonamiento completo: qué evidencia lo sostiene, qué predicción se hizo y si se cumplió, y dónde señaló el apalancamiento. Es el archivo que responde, dentro de un año, por qué se concluyó lo que se concluyó.
+- **Propósito.** Por qué intervenir y qué se busca, incluida la pregunta de quién se beneficia del statu quo.
+- **Frontera.** Qué queda dentro y fuera del sistema, y la crítica de esa elección.
+- **Actores.** Quiénes son, cuánto poder tienen, y cómo se ve el sistema desde donde está cada uno.
+- **Comportamiento.** La historia del sistema en el tiempo, antes de teorizar su estructura.
+- **Estructura.** El mapa causal: ciclos, retrasos y el arquetipo si aparece uno.
+- **Modelos mentales.** Los supuestos que hacen parecer razonable la estructura actual.
+- **Apalancamiento.** Dónde intervenir, con la dirección explícita en que se empuja.
+- **Intervenciones.** Qué se prueba, a qué escala y en qué plazo.
+- **Riesgos.** Consecuencias no buscadas de las intervenciones elegidas.
+- **Indicadores.** Qué se mira, con qué frecuencia, y qué gatillaría revisar el análisis.
+- **Métodos aplicados** *(anexo)*. Qué método se usó en cada bloque y por qué.
+- **Arquetipos identificados** *(anexo)*. Cada arquetipo con la evidencia que lo sostiene.
 
 Esos doce módulos viven junto a un índice y a tres registros transversales:
 
@@ -97,20 +86,15 @@ Esos doce módulos viven junto a un índice y a tres registros transversales:
 └── intervencion-sistemica.md    el documento final, compilado solo al cerrar
 ```
 
-Cada sección lleva un frontmatter (`estado`, `depende_de`, `afecta_a`) que arma un grafo de dependencias. Antes de escribir cualquier sección, el skill relee de qué depende y qué depende de ella para detectar contradicciones y alertarlas **antes** de escribir.
+Cada sección lleva un frontmatter (`estado`, `version`, `depende_de`) que la ubica en un grafo de dependencias declarado en un solo lugar. Antes de escribir cualquier sección, el skill relee de qué depende y qué depende de ella para detectar contradicciones y alertarlas **antes** de escribir.
 
 ### Las cuatro flechas de retorno
 
-El grafo no es una cadena sino un ciclo. Cuatro dependencias corren hacia atrás, cada una con un disparador concreto:
-
-1. **De apalancamiento hacia frontera.** Si el punto de mayor fuerza queda fuera de la frontera dibujada, la frontera estaba mal trazada.
-2. **De modelos mentales hacia propósito.** Si el propósito que el comportamiento revela no es el declarado, hay que volver al principio. Es la flecha que más incomoda y la que más valor produce.
-3. **De riesgos hacia intervenciones.** El módulo de consecuencias existe para matar intervenciones antes de correrlas.
-4. **De indicadores hacia comportamiento.** El sistema sigue moviéndose mientras actúas. Esta flecha es la que separa un diagnóstico de una intervención viva.
+El grafo no es una cadena sino un ciclo: cuatro dependencias corren hacia atrás, cada una con su disparador. **Apalancamiento → frontera**, cuando la palanca principal queda fuera del encuadre. **Modelos mentales → propósito**, cuando el propósito revelado no es el declarado. **Riesgos → intervenciones**, cuando una consecuencia mata o cambia lo propuesto. **Indicadores → comportamiento**, cuando el sistema se movió distinto de lo previsto. El disparador y la fuente de cada una están en `references/entregable.md`.
 
 ### Los métodos que necesitan una sala
 
-Buena parte del repertorio de Baron son dinámicas presenciales que un skill de conversación no puede conducir. El circuito es de ida y vuelta: el skill recomienda el taller con su brief, dice qué tiene que volver y en qué forma, y procesa el resultado por el `inbox/`. Y **nunca bloquea**: si no hay tiempo o equipo, co-construye el bloque con lo que el usuario sí sabe, marcando esa parte como supuesto y no como dato verificado.
+Buena parte del repertorio de Baron son dinámicas presenciales que un skill de conversación no puede conducir. El circuito es de ida y vuelta: el skill recomienda el taller con su brief, dice qué tiene que volver y en qué forma, y procesa el resultado por el `inbox/`. Si no hay tiempo o equipo, **avanza igual**: co-construye el bloque con lo que el usuario sí sabe, marcando esa parte como supuesto y no como dato verificado.
 
 ## Instalación
 
@@ -141,7 +125,7 @@ El skill dispara cuando el usuario quiere entender por qué un problema se repit
 Y para las versiones vigentes de los marcos que los libros presentan en versiones anteriores:
 
 - David J. Abson et al., ["Leverage points for sustainability transformation"](https://link.springer.com/article/10.1007/s13280-016-0800-y) (*Ambio*, 2017), para el agrupamiento de los doce puntos en cuatro dominios.
-- Gerald Midgley, ["The Systemic Intervention Approach"](https://www.scienceopen.com/hosted-document?doi=10.54120/jost.000050) (*Journal of Systems Thinking*, 2023), para la crítica de frontera como punto de partida.
+- Gerald Midgley, ["The Systemic Intervention Approach"](https://www.scienceopen.com/hosted-document?doi=10.54120/jost.000050) (*Journal of Systems Thinking*, 2023), para el Boundary Critique como punto de partida.
 - Dave Snowden, [Cynefin St David's Day 2021](https://thecynefin.co/cynefin-st-davids-day-2021-1-of-3/), para el dominio aporético y las zonas liminales.
 - Peter Senge, Hal Hamilton y John Kania, ["The Dawn of System Leadership"](https://ssir.org/pdf/Winter_2015_The_Dawn_of_System_Leadership.pdf) (*Stanford Social Innovation Review*, 2015), para la versión condensada del marco de Senge posterior a la edición de 2006.
 

@@ -2,18 +2,18 @@
 
 Fuentes: Werner Ulrich, Critical Systems Heuristics (CSH), vía Christian Baron, *Methods for Systems Thinking* (2026); Gerald Midgley, *The Systemic Intervention Approach* (2023); Peter Checkland, Soft Systems Methodology (SSM); Peter Senge, *The Fifth Discipline* (2006), capítulos 9 y 11; Chris Argyris, action science.
 
-Este archivo cubre los bloques 2, 3 y 6. Es el corazón ético y conversacional del skill: la parte donde el análisis deja de ser sobre un sistema allá afuera y se vuelve sobre quiénes lo definen y desde dónde.
+Este archivo cubre los bloques `frontera`, `actores` y `modelos-mentales`. Es el corazón ético y conversacional del skill: la parte donde el análisis deja de ser sobre un sistema allá afuera y se vuelve sobre quiénes lo definen y desde dónde.
 
 Índice:
 1. [Por qué la frontera va primero](#1-por-qué-la-frontera-va-primero)
-2. [Bloque 2: trazar y criticar la frontera](#2-bloque-2-trazar-y-criticar-la-frontera)
+2. [El bloque `frontera`: trazar y criticar](#2-el-bloque-frontera-trazar-y-criticar)
 3. [Critical Systems Heuristics: las doce preguntas](#3-critical-systems-heuristics-las-doce-preguntas)
-4. [Bloque 3: actores, poder y perspectivas](#4-bloque-3-actores-poder-y-perspectivas)
+4. [El bloque `actores`: poder y perspectivas](#4-el-bloque-actores-poder-y-perspectivas)
 5. [CATWOE y la root definition](#5-catwoe-y-la-root-definition)
-6. [Bloque 6: modelos mentales](#6-bloque-6-modelos-mentales)
+6. [El bloque `modelos-mentales`](#6-el-bloque-modelos-mentales)
 7. [Las cuatro herramientas de Senge](#7-las-cuatro-herramientas-de-senge)
-8. [Diálogo y discusión](#8-diálogo-y-discusión)
-9. [Rutinas defensivas](#9-rutinas-defensivas)
+8. [Dialogue and Discussion](#8-dialogue-and-discussion-diálogo-y-discusión)
+9. [Defensive Routines](#9-defensive-routines-rutinas-defensivas)
 
 ---
 
@@ -27,13 +27,13 @@ Meadows llega al mismo lugar desde la dinámica: no hay sistemas separados, el m
 
 Y agrega el criterio que resuelve: **la frontera correcta rara vez coincide con la frontera de una disciplina académica ni con una frontera política.** Los ríos son fronteras cómodas entre países y las peores posibles para gestionar la cantidad y calidad del agua.
 
-Lo que la tradición crítica agrega, y que es la razón de que este bloque vaya primero, es que **la frontera no es solo técnica, es política**. Churchman fue de los primeros en señalar la dimensión ética: definir un sistema privilegia inherentemente unas perspectivas y margina otras. Ulrich lo formalizó: **todo juicio de frontera tiene consecuencias éticas**. Y Midgley, en su formulación de 2023, pone la crítica de frontera como el punto de partida de toda intervención, seguida de la mezcla creativa de métodos: primero exploras qué fronteras y qué valores podrían importarle a quiénes, y de ahí sale qué métodos tiene sentido usar.
+Lo que la tradición crítica agrega, y que es la razón de que este bloque vaya primero, es que **la frontera no es solo técnica, es política**. Churchman fue de los primeros en señalar la dimensión ética: definir un sistema privilegia inherentemente unas perspectivas y margina otras. Ulrich lo formalizó: **todo boundary judgment (juicio de frontera) tiene consecuencias éticas**. Y Midgley, en su formulación de 2023, pone el Boundary Critique como el punto de partida de toda intervención, seguida de la mezcla creativa de métodos: primero exploras qué fronteras y qué valores podrían importarle a quiénes, y de ahí sale qué métodos tiene sentido usar.
 
 Por eso en este skill la frontera no es un método más del menú. Es lo que decide cuál será el menú.
 
 ---
 
-## 2. Bloque 2: trazar y criticar la frontera
+## 2. El bloque `frontera`: trazar y criticar
 
 Dos movimientos, y el segundo es el que importa.
 
@@ -67,7 +67,7 @@ La utilidad de este ejercicio no es llegar a la frontera correcta, que no existe
 
 ## 3. Critical Systems Heuristics: las doce preguntas
 
-CSH, de Werner Ulrich, es la versión completa y estructurada de la crítica de frontera. Doce preguntas en cuatro grupos, respondidas **dos veces cada una**: en modo descriptivo ("es") y en modo normativo ("debería ser"). Eso da veinticuatro respuestas, y el valor está en las brechas entre las dos columnas.
+CSH, de Werner Ulrich, es la versión completa y estructurada del Boundary Critique. Doce preguntas en cuatro grupos, respondidas **dos veces cada una**: en modo descriptivo ("es") y en modo normativo ("debería ser"). Eso da veinticuatro respuestas, y el valor está en las brechas entre las dos columnas.
 
 **Fuentes de motivación**
 1. ¿Quién es, y quién debería ser, el cliente o beneficiario del sistema?
@@ -97,7 +97,7 @@ Cuando el sistema tiene implicancias éticas fuertes o hay conflicto declarado e
 
 ---
 
-## 4. Bloque 3: actores, poder y perspectivas
+## 4. El bloque `actores`: poder y perspectivas
 
 Este bloque existe porque **las perspectivas no son opiniones**: moldean qué se mapea, qué elementos se consideran importantes y qué resultados se persiguen. Omitirlas produce comprensiones estrechas y sesgadas del sistema, no solo incompletas.
 
@@ -129,7 +129,7 @@ Este ejercicio es el que hace operativa la racionalidad acotada (`conceptos.md`,
 
 ## 5. CATWOE y la root definition
 
-De Peter Checkland, dentro de Soft Systems Methodology (SSM). Sirve para clarificar el propósito de un sistema desde seis ángulos, y es especialmente bueno cuando **distintas personas creen estar hablando del mismo sistema y no lo están**.
+CATWOE (Customers, Actors, Transformation, Worldview, Owners, Environmental constraints), de Peter Checkland, dentro de Soft Systems Methodology (SSM). Sirve para clarificar el propósito de un sistema desde seis ángulos, y es especialmente bueno cuando **distintas personas creen estar hablando del mismo sistema y no lo están**.
 
 | Letra | Qué es | Qué preguntas |
 |---|---|---|
@@ -152,11 +152,11 @@ Y la letra que casi siempre rinde más es la W. Es la que nadie enuncia y la que
 
 ---
 
-## 6. Bloque 6: modelos mentales
+## 6. El bloque `modelos-mentales`
 
 Es la capa más profunda del Iceberg: debajo de los eventos están los patrones, debajo de los patrones las estructuras, y debajo de las estructuras **las creencias y supuestos que hacen que esas estructuras parezcan razonables**.
 
-La tesis de Argyris que hay que tener presente: la gente no siempre se comporta de acuerdo con sus **teorías declaradas**, lo que dice; pero siempre se comporta de acuerdo con sus **teorías en uso**, sus modelos mentales reales.
+La tesis de Argyris que hay que tener presente: la gente no siempre se comporta de acuerdo con su **Espoused Theory** (teoría declarada), lo que dice; pero siempre se comporta de acuerdo con su **Theory-in-Use** (teoría en uso), sus modelos mentales reales.
 
 Y la observación de Senge que explica por qué este bloque existe: el problema de los modelos mentales no es que sean correctos o incorrectos, porque todo modelo es una simplificación. El problema aparece cuando **se vuelven implícitos**, cuando existen por debajo del nivel de conciencia. Los ejecutivos de Detroit no decían "tenemos un modelo mental según el cual al público solo le importa el estilo". Decían "al público solo le importa el estilo". Al no examinarse, no cambian; y como el mundo sí cambia, la brecha se ensancha y las acciones se vuelven cada vez más contraproducentes.
 
@@ -170,7 +170,7 @@ Esa técnica es transferible y es la mejor forma de trabajar este bloque cuando 
 
 Por defecto este bloque mapea los modelos mentales **de los actores del sistema**.
 
-Cuando aparece un conflicto donde el usuario es parte, ofrécele explícitamente correr la columna izquierda o la escalera de inferencia **sobre él mismo**, explicando qué produce y por qué puede incomodar. Si dice que no, no insistas y trabaja el bloque con los actores.
+Cuando aparece un conflicto donde el usuario es parte, ofrécele explícitamente correr la Left-Hand Column (columna izquierda) o la Ladder of Inference (escalera de inferencia) **sobre él mismo**, explicando qué produce y por qué puede incomodar. Si dice que no, no insistas y trabaja el bloque con los actores.
 
 Por qué se ofrece en vez de omitirse: la lección central de Senge es que el pensamiento sistémico evoca defensividad justamente porque implica que los problemas nacen de nuestras propias políticas y no de fuerzas fuera de nuestro control. Un análisis que exime al usuario de esa incomodidad suele ser un análisis que no llegó al fondo. Pero es su decisión, no tuya.
 
@@ -178,13 +178,13 @@ Por qué se ofrece en vez de omitirse: la lección central de Senge es que el pe
 
 ## 7. Las cuatro herramientas de Senge
 
-### Teoría declarada frente a teoría en uso
+### Espoused Theory y Theory-in-Use
 
 Buscar las brechas entre lo que alguien dice que valora y lo que hace. "Confiamos en la gente" junto a tres niveles de aprobación para una compra de cincuenta dólares.
 
-La primera pregunta ante una brecha no es acusatoria sino aclaratoria: **¿de verdad valoro la teoría declarada, es parte de mi visión?** Si no hay compromiso real con ella, la brecha no es una tensión creativa entre realidad y aspiración, es solo una postura. Si sí lo hay, la brecha es información útil y no hipocresía.
+La primera pregunta ante una brecha no es acusatoria sino aclaratoria: **¿de verdad valoro esta Espoused Theory, es parte de mi visión?** Si no hay compromiso real con ella, la brecha no es una tensión creativa entre realidad y aspiración, es solo una postura. Si sí lo hay, la brecha es información útil y no hipocresía.
 
-### Saltos de abstracción
+### Leaps of Abstraction (saltos de abstracción)
 
 Pasar de la observación directa a la generalización sin probarla, y después tratar la generalización como hecho.
 
@@ -192,13 +192,13 @@ El caso Laura: colegas que observan que rara vez elogia, que a veces se queda mi
 
 Cómo detectarlos: preguntar **cuál es el dato en el que se basa esta generalización**, y después preguntarse si uno está dispuesto a considerar que puede ser inexacta. La segunda pregunta hay que hacérsela en serio: si la respuesta es no, no tiene sentido seguir.
 
-### La columna izquierda
+### The Left-Hand Column (columna izquierda)
 
 Escribir un intercambio real en dos columnas: a la derecha lo que se dijo, a la izquierda lo que se pensó y no se dijo.
 
 Lo que revela no es que uno tenga pensamientos poco caritativos, que eso ya se sabe. Revela **cómo esos pensamientos no dichos determinan lo que sí se dice**, y cómo entre los dos se destruye la oportunidad de aprender algo. En el ejemplo de Senge, el que piensa "tiene miedo de ver la verdad" acaba preguntando "¿cómo estuvo la presentación?" en vez de decir lo que sabe, y la conversación termina sin ningún problema definido y sin ningún curso de acción.
 
-### Equilibrar indagación y alegato
+### Balancing Inquiry and Advocacy (indagación y alegato)
 
 El alegato sin indagación engendra más alegato: es literalmente un arquetipo de escalada. Mientras más razonablemente argumenta A, más amenazado se siente B, y las posturas se endurecen.
 
@@ -220,13 +220,13 @@ Estas pautas son ruedas de apoyo, no un formulario. De nada sirven si uno no est
 
 ---
 
-## 8. Diálogo y discusión
+## 8. Dialogue and Discussion (diálogo y discusión)
 
 De David Bohm, vía Senge. Son dos modos distintos de conversar y confundirlos es la razón de que muchos equipos no tengan ninguno de los dos.
 
-| | Discusión | Diálogo |
+| | Discussion | Dialogue |
 |---|---|---|
-| Raíz de la palabra | Percusión, concusión | *Dia-logos*, el significado fluyendo a través |
+| Raíz de la palabra | Percussion, concussion | *Dia-logos*, el significado fluyendo a través |
 | Qué se hace | Se presentan y defienden posturas | Se exploran asuntos complejos suspendiendo la propia postura |
 | Movimiento | **Converge** | **Diverge** |
 | Para qué sirve | Tomar una decisión que hay que tomar ahora | Comprender más ricamente antes de decidir |
@@ -245,7 +245,7 @@ Bohm mismo dudaba de que el diálogo fuera posible en organizaciones, por la seg
 
 ---
 
-## 9. Rutinas defensivas
+## 9. Defensive Routines (rutinas defensivas)
 
 De Argyris. Son hábitos arraigados que nos protegen de la vergüenza o la amenaza de exponer nuestro pensamiento, y que por lo mismo nos impiden aprender.
 

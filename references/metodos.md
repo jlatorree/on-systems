@@ -2,31 +2,22 @@
 
 Fuente: Christian Baron, *Methods for Systems Thinking: 65+ Practical Approaches* (Routledge, 2026), con las procedencias originales de cada método.
 
-Este archivo se lee en el Paso 0 y antes de cada bloque. Tiene dos trabajos: dar el criterio para elegir método, y decir con honestidad cuáles puedes conducir tú y cuáles necesitan una sala con gente.
+Este archivo se lee en el Paso 0, y antes de los bloques que apuntan acá desde la tabla de `SKILL.md`: `proposito`, `intervenciones`, `riesgos` e `indicadores`. Tiene dos trabajos: dar la profundidad para elegir método, y decir con honestidad cuáles puedes conducir tú y cuáles necesitan una sala con gente.
 
 Índice:
-1. [Los cinco criterios de selección](#1-los-cinco-criterios-de-selección)
+1. [Relojes y nubes, y las cinco áreas de foco](#1-relojes-y-nubes-y-las-cinco-áreas-de-foco)
 2. [La estructura 5M](#2-la-estructura-5m)
-3. [Marcos de encuadre: Cynefin y la matriz de Stacey](#3-marcos-de-encuadre-cynefin-y-la-matriz-de-stacey)
+3. [Marcos de encuadre: Cynefin y la Certainty/Agreement Matrix](#3-marcos-de-encuadre-cynefin-y-la-certaintyagreement-matrix)
 4. [Los que puedes conducir](#4-los-que-puedes-conducir)
 5. [Los que necesitan una sala](#5-los-que-necesitan-una-sala)
-6. [El circuito de ida y vuelta](#6-el-circuito-de-ida-y-vuelta)
 
 ---
 
-## 1. Los cinco criterios de selección
+## 1. Relojes y nubes, y las cinco áreas de foco
 
-De Baron, y son los que fijan la ruta en el Paso 0.
+Los cinco criterios de selección de Baron están en `SKILL.md`, en el Paso 0, porque son un paso que se ejecuta. Acá va la profundidad del primero, que es el que decide el modo de trabajo completo.
 
-| Criterio | Qué preguntar |
-|---|---|
-| **Tipo de problema** | ¿Es un reloj o una nube? |
-| **Propósito** | ¿Qué se necesita lograr: entender, colaborar, decidir, innovar, adaptar? |
-| **Personas** | ¿Quién tiene que estar involucrado y cuánta participación es posible de verdad? |
-| **Recursos** | ¿Cuánto tiempo, capacidad y acceso hay? |
-| **Evidencia** | ¿Se necesitan historias, números, o ambos? ¿Qué hay y qué falta? |
-
-**Relojes y nubes**, de Karl Popper, es la distinción más rentable del Paso 0 porque decide el modo de trabajo completo:
+**Relojes y nubes**, de Karl Popper, es la distinción más rentable del Paso 0:
 
 - Un **reloj** está estructurado y es predecible: se descompone en partes y se resuelve.
 - Una **nube** es desordenada e impredecible: se mueve mientras intentas definirla.
@@ -35,7 +26,7 @@ Tratar una nube como reloj lleva a sobreanalizar y trabarse. Tratar un reloj com
 
 Y la advertencia de Baron, que hay que respetar: **no hay fórmula para los problemas nube**. Aplicar una receta fija estrecharía el pensamiento en vez de ampliarlo. Lo que hay es notar el tipo de problema, aplicar un enfoque que calce, ver qué revela y ajustar.
 
-Los cinco criterios se cruzan además con las **cinco áreas de foco** que Baron usa para etiquetar cada método: Understand (visualizar y dar sentido), Collaborate (involucrar y alinear), Strategize (planear considerando la complejidad), Innovate (encontrar soluciones cuando lo habitual no alcanza) y Adapt (monitorear y refinar).
+Los criterios se cruzan además con las **cinco áreas de foco** que Baron usa para etiquetar cada método: Understand (visualizar y dar sentido), Collaborate (involucrar y alinear), Strategize (planear considerando la complejidad), Innovate (encontrar soluciones cuando lo habitual no alcanza) y Adapt (monitorear y refinar).
 
 ---
 
@@ -43,13 +34,13 @@ Los cinco criterios se cruzan además con las **cinco áreas de foco** que Baron
 
 Cinco categorías que organizan los métodos por tipo de trabajo. **No es un proceso fijo**: se puede entrar por cualquier punto y moverse hacia adelante y hacia atrás. Ese es exactamente el punto del libro y la razón de que el Paso 0 de este skill proponga un punto de entrada en vez de recorrer todo por orden.
 
-| M | Para qué | Bloque del entregable |
+| M | Para qué | Bloques del entregable |
 |---|---|---|
-| **Motivate** | Clarificar por qué y para qué intervenir | 1 |
-| **Meet** | Involucrar actores y perspectivas | 2, 3 |
-| **Map** | Entender y visualizar el sistema | 4, 5, 6 |
-| **Make** | Actuar y crear soluciones | 7, 8 |
-| **Manage** | Evaluar y adaptar en el tiempo | 9, 10 |
+| **Motivate** | Clarificar por qué y para qué intervenir | `proposito` |
+| **Meet** | Involucrar actores y perspectivas | `frontera`, `actores` |
+| **Map** | Entender y visualizar el sistema | `comportamiento`, `estructura`, `modelos-mentales` |
+| **Make** | Actuar y crear soluciones | `apalancamiento`, `intervenciones` |
+| **Manage** | Evaluar y adaptar en el tiempo | `riesgos`, `indicadores` |
 
 ### Las preguntas de Motivate
 
@@ -62,7 +53,7 @@ Y la observación que hace este bloque valioso y que hay que trabajar sin eufemi
 
 ---
 
-## 3. Marcos de encuadre: Cynefin y la matriz de Stacey
+## 3. Marcos de encuadre: Cynefin y la Certainty/Agreement Matrix
 
 Los dos aparecen en Motivate y sirven para encuadrar la situación. Los dos tienen letra chica que hay que respetar.
 
@@ -80,9 +71,9 @@ De Dave Snowden. Clasifica situaciones según cómo se percibe la relación entr
 
 **Usa la versión vigente, no la del libro.** Baron presenta el quinto dominio como "Confused" y reconoce en una nota que existen refinamientos que decide no incluir. Desde 2021 Snowden reemplazó ese dominio central por el **aporético**, que no es confusión del observador sino indeterminación genuina del asunto, y sumó las **zonas liminales** entre dominios como parte del modelo: los bordes importan tanto como los dominios, en particular el borde entre Clear y Chaotic, donde la complacencia frente a lo aparentemente obvio produce fracasos catastróficos.
 
-La implicancia práctica de Cynefin para este skill: **en el dominio complejo se sondea antes de decidir.** Eso es exactamente lo que hace el bloque 8 con experimentos chicos, y es la razón de que este skill no entregue planes cerrados.
+La implicancia práctica de Cynefin para este skill: **en el dominio complejo se sondea antes de decidir.** Eso es exactamente lo que hace `intervenciones` con experimentos chicos, y es la razón de que este skill no entregue planes cerrados.
 
-### La matriz Certidumbre-Acuerdo
+### The Certainty/Agreement Matrix (matriz Certidumbre-Acuerdo)
 
 Dos ejes: cuánto se entiende la relación causa-efecto, y cuánto acuerdo hay entre los actores sobre metas y soluciones.
 
@@ -105,7 +96,7 @@ Estos funcionan en conversación y sobre documentos. Son los que este skill usa 
 
 ### Para Meet
 
-- **Stakeholder Mapping**, **CATWOE**, **Boundary Critique**, **Critical Systems Heuristics (CSH)**, **Ladder of Inference**. Todos en `frontera-y-perspectivas.md`.
+- **Stakeholder Mapping**, **CATWOE** (Customers, Actors, Transformation, Worldview, Owners, Environmental constraints), **Boundary Critique**, **Critical Systems Heuristics (CSH)**, **Ladder of Inference**. Todos en `frontera-y-perspectivas.md`.
 - **Speed Framing.** Reformular un mismo problema varias veces desde ángulos distintos: otra mirada, síntoma o causa, más grande o más chico, al revés, en otro momento del tiempo. Rápido y muy bueno para desatascar un problema mal planteado. Funciona perfectamente en conversación.
 
 ### Para Map
@@ -131,7 +122,7 @@ Estos funcionan en conversación y sobre documentos. Son los que este skill usa 
 ### Para Manage
 
 - **Lag vs. Lead Indicator Tracking.** Separar los indicadores de resultado, que llegan tarde por definición, de las señales tempranas que predicen. Para cada indicador de resultado, la pregunta es qué señalaría progreso o problema **antes** de que el resultado sea visible. Es la verificación 8 del cierre del skill.
-- **Futures Wheel**, de Jerome Glenn. Consecuencias de primer, segundo y tercer orden alrededor de una decisión. Explora posibilidades, no predice. Es el método central del bloque 9 y funciona muy bien en conversación.
+- **Futures Wheel**, de Jerome Glenn. Consecuencias de primer, segundo y tercer orden alrededor de una decisión. Explora posibilidades, no predice. Es el método central de `riesgos` y funciona muy bien en conversación.
 - **Scenario Stress Testing.** Someter el plan a dos o tres escenarios adversos realistas y ver qué se rompe y qué aguanta. Complementa a Futures Wheel: uno explora ramificaciones, el otro busca puntos de quiebre.
 - **Outcomes Mapping**, de Earl, Carden y Smutylo. Para cada actor cuyo comportamiento se busca cambiar, tres niveles de marcadores de progreso: lo que **esperarías ver** (cambios iniciales), lo que **te gustaría ver** (mayor involucramiento) y lo que **te encantaría ver** (cambios de fondo). Excelente cuando el resultado depende de que otros cambien su conducta y no de entregar un producto.
 - **Scenario Planning**, de la tradición de Pierre Wack en Shell. Dos incertidumbres críticas como ejes, cuatro futuros en los cuadrantes, y la búsqueda de las decisiones que funcionan en los cuatro. Ver el caso Shell en `frontera-y-perspectivas.md`, sección 6.
@@ -159,16 +150,4 @@ No los puedes conducir. Recomiéndalos con brief cuando de verdad sean lo mejor,
 
 **Qué hace bueno un brief.** Objetivo, participantes y perfiles, tiempo, materiales, montaje, pasos con sus tiempos, preguntas de cierre, y **qué tiene que volver**. Sin lo último el taller se queda en la sala.
 
----
-
-## 6. El circuito de ida y vuelta
-
-Un taller cuyo resultado no vuelve es tiempo perdido para el análisis. Los tres pasos:
-
-**1. Recomienda con brief.** Solo cuando el método presencial es claramente mejor que trabajarlo contigo. Explica qué produce que no se puede producir conversando: normalmente, experiencia compartida, desacuerdo visible entre personas que no se hablan, o conocimiento que está distribuido en varias cabezas.
-
-**2. Di qué vuelve y en qué forma.** Sé específico. No "cuéntame cómo fue" sino: el mapa fotografiado, la lista de variables que aparecieron, **los desacuerdos que no se resolvieron** (que suelen ser lo más valioso), y qué sorprendió a los participantes. Pide que se deje en `inbox/`.
-
-**3. Nunca bloquees.** Si no hay tiempo, equipo o mandato, trabajen el bloque co-creándolo con lo que el usuario sí sabe. Eso es legítimo y suele alcanzar para avanzar.
-
-Lo que no es legítimo es pasar por dato verificado lo que salió de la cabeza de una persona. Lo que el usuario supone sobre cómo ven las cosas sus colegas es **un supuesto**, se marca como tal, y su prueba es precisamente preguntarles. Ver `investigacion.md`.
+El circuito completo de ida y vuelta, y qué hacer cuando el taller no se puede correr, están en `SKILL.md`. Y la regla que lo sostiene: lo que el usuario supone sobre cómo ven las cosas sus colegas es **un supuesto**, se marca como tal, y su prueba es precisamente preguntarles (`investigacion.md`).

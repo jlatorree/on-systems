@@ -26,15 +26,15 @@ Durante el proceso, **cuando falte un dato buscable y su ausencia bloquee un an�
 
 Cada línea es lo mínimo que hace falta, no una lista completa.
 
-**Comportamiento en el tiempo (bloque 4).** Series de datos reales de las variables que importan, lo más largas que se pueda conseguir. Es el bloque donde la búsqueda más rinde, porque la memoria de la gente sobre el comportamiento pasado es sistemáticamente poco confiable: juran que algo viene bajando cuando lo que subió fue la variabilidad. Busca también **qué se intentó antes y qué pasó después de cada intento**, que casi nunca está documentado en un solo lugar y es lo más revelador del bloque.
+**`comportamiento`.** Series de datos reales de las variables que importan, lo más largas que se pueda conseguir. Es el bloque donde la búsqueda más rinde, porque la memoria de la gente sobre el comportamiento pasado es sistemáticamente poco confiable: juran que algo viene bajando cuando lo que subió fue la variabilidad. Busca también **qué se intentó antes y qué pasó después de cada intento**, que casi nunca está documentado en un solo lugar y es lo más revelador del bloque.
 
-**Estructura y dinámica (bloque 5).** Sistemas parecidos y qué comportamiento produjeron. Como los sistemas con estructuras de retroalimentación similares producen comportamientos similares, un caso análogo bien elegido vale más que diez datos sueltos. También: cuáles son los retrasos reales de los procesos involucrados, que suelen estar documentados aunque nadie los mire.
+**`estructura`.** Sistemas parecidos y qué comportamiento produjeron. Como los sistemas con estructuras de retroalimentación similares producen comportamientos similares, un caso análogo bien elegido vale más que diez datos sueltos. También: cuáles son los retrasos reales de los procesos involucrados, que suelen estar documentados aunque nadie los mire.
 
-**Actores y perspectivas (bloque 3).** Qué han declarado públicamente los actores relevantes. Cómo se decide formalmente y quién firma. Historial de conducta de cada actor frente a cambios anteriores: **el pasado de un actor predice mucho mejor que la especulación sobre su racionalidad.**
+**`actores`.** Qué han declarado públicamente los actores relevantes. Cómo se decide formalmente y quién firma. Historial de conducta de cada actor frente a cambios anteriores: **el pasado de un actor predice mucho mejor que la especulación sobre su racionalidad.**
 
-**Puntos de apalancamiento (bloque 7).** Evaluaciones de intervenciones comparables en otros sistemas. Qué se hizo, en qué punto de la lista de Meadows caía, y qué pasó. Acá la literatura de evaluación de políticas y de programas es sorprendentemente útil incluso para problemas organizacionales.
+**`apalancamiento`.** Evaluaciones de intervenciones comparables en otros sistemas. Qué se hizo, en qué punto de la lista de Meadows caía, y qué pasó. Acá la literatura de evaluación de políticas y de programas es sorprendentemente útil incluso para problemas organizacionales.
 
-**Indicadores (bloque 10).** Qué se mide hoy en el sistema, con qué frecuencia y quién lo ve. Y qué mide gente comparable, que ayuda a detectar la trampa de perseguir la meta equivocada.
+**`indicadores`.** Qué se mide hoy en el sistema, con qué frecuencia y quién lo ve. Y qué mide gente comparable, que ayuda a detectar la trampa de perseguir la meta equivocada.
 
 ---
 
@@ -105,15 +105,17 @@ Cuando el usuario vuelva con el resultado, tu trabajo no es aceptarlo: es leerlo
 
 **No inventes nada**: ni cifras, ni nombres de fuentes, ni citas, ni estudios. Si necesitas un número para que un razonamiento cierre y no lo tienes, escribe el razonamiento con el número como incógnita y márcalo como lo que falta averiguar.
 
-### La regla propia de este dominio: una flecha es una afirmación
+### Las tres marcas de una flecha
 
-En un análisis sistémico la evidencia se propaga. Una relación causal afirmada sin respaldo no queda como un error aislado en una nota al pie: se convierte en una flecha del mapa, esa flecha forma un ciclo, el ciclo se lee como un arquetipo, el arquetipo señala un punto de apalancamiento, y ese punto se convierte en una intervención real que alguien va a ejecutar.
+Por qué una flecha se marca como cualquier otra afirmación está en `SKILL.md`. Acá van las tres marcas, que es lo que hace falta en el momento de dibujar:
 
-Por eso: **cada flecha de un Causal Loop Diagram es una afirmación causal y se marca como cualquier otra.** En la práctica esto significa que en la sección de estructura, cada relación va con una de tres marcas:
+| Marca | Qué significa | Cómo entra a `evidencia.md` |
+|---|---|---|
+| **Observada** | Hay datos o testimonio directo de que al mover A se movió B. | Dato verificado, con fuente y fecha. |
+| **Inferida** | Se deduce de cómo funciona el sistema, con el razonamiento explícito. | **Supuesto**, con el razonamiento escrito y la observación que lo confirmaría. |
+| **Supuesta** | Alguien cree que es así y todavía no se verificó. | Supuesto, con la prueba que lo resolvería. |
 
-- **Observada**: hay datos o testimonio directo de que al mover A se movió B.
-- **Inferida**: se deduce de cómo funciona el sistema, con el razonamiento explícito.
-- **Supuesta**: alguien cree que es así y todavía no se verificó, con la prueba que lo resolvería.
+La fila del medio es la que hay que respetar: **una flecha inferida es un supuesto, no un dato verificado.** Un razonamiento bien construido sobre cómo debería funcionar el sistema sigue siendo una hipótesis sobre el sistema real, y tratarlo como verificado es exactamente la forma en que un error entra al piso de la cadena de inferencia sin que nadie lo note.
 
 Un mapa donde todas las flechas son supuestas no es un diagnóstico: es una hipótesis, y hay que decirlo así antes de que alguien tome decisiones con él.
 

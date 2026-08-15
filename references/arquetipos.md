@@ -1,6 +1,6 @@
 # Arquetipos: los patrones que se repiten
 
-Fuentes: Peter Senge, *The Fifth Discipline* (2006), capítulos 6 y 7 y apéndice 2; Donella Meadows, *Thinking in Systems* (2008), capítulo 5, donde los llama "trampas de sistemas y oportunidades".
+Fuentes: Peter Senge, *The Fifth Discipline* (2006), capítulos 6 y 7 y apéndice 2; Donella Meadows, *Thinking in Systems* (2008), capítulo 5, donde los llama "systems traps and opportunities" (trampas de sistemas y oportunidades).
 
 Los dos autores describen el mismo territorio con nombres parcialmente distintos. Este archivo los reconcilia: usa el nombre canónico en inglés de Senge, que es el que circula en la literatura, e incorpora lo que Meadows agrega en cada caso.
 
@@ -32,7 +32,7 @@ Los dos autores describen el mismo territorio con nombres parcialmente distintos
 
 **Dónde está el apalancamiento.** En la paciencia o en la velocidad del sistema, no en la fuerza de la corrección. **En un sistema lento, la agresividad produce inestabilidad.** O tienes paciencia, o vuelves el sistema más responsivo.
 
-**Casos.** La ducha con la cañería larga. Los desarrolladores inmobiliarios que siguen construyendo hasta que el mercado se ablanda, momento en el cual ya hay suficiente en obra para garantizar la sobreoferta. Los ciclos de sobre y subinventario del juego de la cerveza.
+**Casos.** La ducha con la cañería larga. Los desarrolladores inmobiliarios que siguen construyendo hasta que el mercado se ablanda, momento en el cual ya hay suficiente en obra para garantizar la sobreoferta. Los ciclos de sobre y subinventario del Beer Game.
 
 **Lo que Meadows agrega:** el caso del concesionario, donde acortar el tiempo de reacción **empeora** las oscilaciones y alargarlo las amortigua. Es el ejemplo más limpio de "alta palanca, dirección equivocada" (`conceptos.md`, sección 5).
 
@@ -114,7 +114,7 @@ Y una vuelta de tuerca de Meadows que vale oro: **la misma estructura funciona a
 
 La otra salida es estructural: negociar un desarme, es decir, crear ciclos balanceadores nuevos que mantengan la competencia dentro de límites.
 
-**Casos.** Las guerras de precios. Las guerras de publicidad. La escalada de alegato en una reunión, donde mientras más vehemente argumenta A, más amenazado se siente B y más fuerte argumenta (ver `frontera-y-perspectivas.md`, indagación y alegato). Dos áreas de una empresa inflando sus estimaciones de presupuesto porque la otra lo hace.
+**Casos.** Las guerras de precios. Las guerras de publicidad. La escalada de alegato en una reunión, donde mientras más vehemente argumenta A, más amenazado se siente B y más fuerte argumenta (ver `frontera-y-perspectivas.md`, Balancing Inquiry and Advocacy). Dos áreas de una empresa inflando sus estimaciones de presupuesto porque la otra lo hace.
 
 **Ojo:** la escalada también puede ser en una buena dirección y seguir siendo un problema, porque cuesta detenerla. Hospitales compitiendo por tener el equipo de diagnóstico más avanzado terminan con costos de salud inviables.
 
@@ -218,6 +218,6 @@ Se distingue de Rule Beating con una prueba simple: en el primero pasa algo est�
 2. **Contrasta con el síntoma de alerta temprana.** Están escritos como frases que la gente dice de verdad. Pregúntale al usuario si ha escuchado esa frase en su organización. Cuando la respuesta es "todo el tiempo", tienes el arquetipo.
 3. **Verifica con una predicción.** Un arquetipo bien identificado predice algo que el usuario todavía no te contó. Si no se cumple, no era ese. Esta es la diferencia entre un diagnóstico y una etiqueta.
 4. **Recién ahí busca el apalancamiento**, que ya viene dicho en la ficha.
-5. **Registra el arquetipo en la sección de anexo** con el razonamiento, no solo el nombre. Dentro de un año alguien va a querer saber por qué.
+5. **Registra el arquetipo en `a2-arquetipos`** con el razonamiento, no solo el nombre, y en el momento: la predicción del paso 3 escrita después de saber el resultado no vale nada. Dentro de un año alguien va a querer saber por qué se concluyó esto.
 
 **Advertencia sobre el uso.** Los arquetipos son plantillas de reconocimiento, no cajas donde meter la realidad. Cuando dos calzan parcialmente, casi siempre significa que hay dos historias mezcladas y que hay que separarlas. Y cuando ninguno calza, no fuerces: el sistema del usuario no tiene la obligación de parecerse a los ejemplos de un libro.

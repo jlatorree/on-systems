@@ -2,14 +2,14 @@
 
 Fuente principal: Donella Meadows, *Thinking in Systems* (2008), capítulo 6, que recoge su ensayo *Leverage Points: Places to Intervene in a System* (1997, revisado 1999).
 
-Este archivo es la referencia del bloque 7. Léelo entero antes de trabajarlo, porque el orden de la lista es el contenido: casi toda su utilidad está en que los puntos donde la gente pone el 95% de su atención son los últimos.
+Este archivo es la referencia del bloque `apalancamiento`. Léelo entero antes de trabajarlo, porque el orden de la lista es el contenido: casi toda su utilidad está en que los puntos donde la gente pone el 95% de su atención son los últimos.
 
 Índice:
 1. [Cómo nació la lista y qué advirtió Meadows](#1-cómo-nació-la-lista-y-qué-advirtió-meadows)
 2. [Los doce puntos](#2-los-doce-puntos)
 3. [Los tres agrupamientos y a quién pertenecen](#3-los-tres-agrupamientos-y-a-quién-pertenecen)
 4. [Las tres advertencias que hay que aplicar siempre](#4-las-tres-advertencias-que-hay-que-aplicar-siempre)
-5. [Cómo se trabaja el bloque 7](#5-cómo-se-trabaja-el-bloque-7)
+5. [Cómo se trabaja el bloque](#5-cómo-se-trabaja-el-bloque)
 
 ---
 
@@ -23,7 +23,7 @@ Y agregó que la lista es tentativa, que su orden es resbaloso, y que hay excepc
 
 El punto de partida es una observación de Jay Forrester: la gente profundamente involucrada en un sistema **suele saber intuitivamente dónde están los puntos de apalancamiento**, y más veces de las que uno creería empuja el cambio en la dirección equivocada. La intuición acierta en el lugar y falla en el sentido.
 
-Los dos ejemplos de Forrester que Meadows usa: el modelo mundial encargado por el Club de Roma, que apuntó al crecimiento como palanca (los líderes del mundo están correctamente fijados en el crecimiento económico como respuesta a casi todo, y empujan con todas sus fuerzas en la dirección equivocada); y su estudio de dinámica urbana de 1969, que mostró que la vivienda social subsidiada era una palanca, y que **mientras menos hay, mejor le va a la ciudad, incluida su gente de bajos ingresos**. Forrester fue ridiculizado. Desde entonces muchos de esos proyectos se demolieron.
+Los dos ejemplos de Forrester que Meadows usa: el modelo mundial encargado por el Club de Roma, que apuntó al crecimiento como palanca (los líderes del mundo están correctamente fijados en el crecimiento económico como respuesta a casi todo, y empujan con todas sus fuerzas en la dirección equivocada); y su *Urban Dynamics* (1969), que mostró que la vivienda social subsidiada era una palanca, y que **mientras menos hay, mejor le va a la ciudad, incluida su gente de bajos ingresos**. Forrester fue ridiculizado. Desde entonces muchos de esos proyectos se demolieron.
 
 ---
 
@@ -174,31 +174,31 @@ Lo que aporta este trabajo, más allá del agrupamiento, es evidencia: al revisa
 
 Es la advertencia central de Meadows y el error más caro del marco. **Encontrar la palanca correcta y empujarla al revés es más frecuente que no encontrarla.** El caso del concesionario (`conceptos.md`, sección 5) es el ejemplo limpio: acortar el tiempo de reacción empeora las oscilaciones y alargarlo las arregla.
 
-Por eso, en el bloque 7, para cada punto elegido el entregable dice explícitamente hacia dónde se empuja y **por qué no es hacia el otro lado**. No es un formalismo: es la verificación que evita el error más común.
+Por eso, para cada punto elegido el entregable dice explícitamente hacia dónde se empuja y **por qué no es hacia el otro lado**. No es un formalismo: es la verificación que evita el error más común.
 
 ### La resistencia
 
 **Cuanto más alto el punto de apalancamiento, más resistirá el sistema a que se lo cambie.** Meadows lo dice con una imagen dura: por eso las sociedades muchas veces borran a los seres verdaderamente lúcidos.
 
-Consecuencia práctica: un punto de apalancamiento profundo y una capacidad política nula producen frustración, no cambio. En el bloque 7 se evalúan las dos dimensiones, **impacto sistémico y factibilidad**, y se dice cuál se elige y por qué. Elegir un punto medio ejecutable puede ser mejor decisión que elegir el más profundo e inalcanzable, siempre que esté dicho que se hizo esa renuncia.
+Consecuencia práctica: un punto de apalancamiento profundo y una capacidad política nula producen frustración, no cambio. Se evalúan las dos dimensiones, **impacto sistémico y factibilidad**, y se dice cuál se elige y por qué. Elegir un punto medio ejecutable puede ser mejor decisión que elegir el más profundo e inalcanzable, siempre que esté dicho que se hizo esa renuncia.
 
 ### La escala
 
 De Baron, y modera el entusiasmo: saber dónde intervenir no dice cómo. **Un punto de apalancamiento a una escala puede no existir en otra, o puede contraproducir.** En algunos casos cambiar mentalidades o metas directamente no es posible.
 
-Por eso el bloque 7 no termina en una lista de palancas sino que entrega al bloque 8, donde se diseñan experimentos chicos: probar, mirar cómo responde el sistema, ajustar.
+Por eso este bloque no termina en una lista de palancas sino que entrega a `intervenciones`, donde se diseñan experimentos chicos: probar, mirar cómo responde el sistema, ajustar.
 
 ---
 
-## 5. Cómo se trabaja el bloque 7
+## 5. Cómo se trabaja el bloque
 
-Requiere al menos el bloque 5 hecho, y gana mucho con el 6. Elegir dónde intervenir con solo la capa de eventos a la vista es la forma más común de errar la dirección.
+Requiere al menos `estructura` hecho, y gana mucho con `modelos-mentales`. Elegir dónde intervenir con solo la capa de eventos a la vista es la forma más común de errar la dirección.
 
 1. **Recoge los candidatos del mapa.** Del Causal Loop Diagram salen los ciclos y los retrasos; del Iceberg salen las estructuras y los modelos mentales; del arquetipo identificado sale un punto de apalancamiento ya nombrado por la literatura. Ese último es el más barato y suele ser el mejor: úsalo primero.
 2. **Ubica cada candidato en la lista de los doce.** Nombra el número y el nivel. Esto no es taxonomía por gusto: sirve para que el usuario vea de golpe si toda su lista está entre el 12 y el 9, que es lo que pasa casi siempre.
 3. **Nombra lo que ya se intentó y en qué punto caía.** Suele ser el momento más revelador de todo el análisis. Si tres intentos previos fueron todos parámetros, eso explica por qué el problema sigue ahí.
 4. **Para cada candidato, escribe la dirección.** Hacia dónde se empuja, y por qué no hacia el otro lado.
 5. **Evalúa impacto y factibilidad** y elige. Una matriz de dos por dos alcanza. Lo importante no es la matriz sino que la renuncia quede escrita.
-6. **Pregunta por los efectos de segundo orden** antes de cerrar: ¿qué más toca este cambio en el sistema?, ¿a quién afecta de formas inesperadas?, ¿hay efectos retrasados o escondidos? Si la respuesta se pone larga, ese candidato pasa al bloque 9 antes de volver.
+6. **Pregunta por los efectos de segundo orden** antes de cerrar: ¿qué más toca este cambio en el sistema?, ¿a quién afecta de formas inesperadas?, ¿hay efectos retrasados o escondidos? Si la respuesta se pone larga, ese candidato pasa a `riesgos` antes de volver.
 
 Lo que no hay que hacer: presentar los doce puntos como un menú para que el usuario elija. La lista es tuya, para leer el sistema; lo que va a la conversación son los dos o tres candidatos reales con su nivel, su dirección y su costo.

@@ -2,7 +2,7 @@
 
 Fuentes: Donella Meadows, *Thinking in Systems: A Primer* (Chelsea Green, 2008); Peter Senge, *The Fifth Discipline*, edición revisada (Currency, 2006); Christian Baron, *Methods for Systems Thinking* (Routledge, 2026).
 
-Este archivo es el vocabulario común del skill y la profundidad de los bloques 4 y 5. Los métodos que operacionalizan estos conceptos están en `metodos.md`; los patrones que forman están en `arquetipos.md`.
+Este archivo es el vocabulario común del skill y la profundidad de los bloques `comportamiento` y `estructura`. Los métodos que operacionalizan estos conceptos están en `metodos.md`; los patrones que forman están en `arquetipos.md`.
 
 Índice:
 1. [La tesis: la estructura genera el comportamiento](#1-la-tesis-la-estructura-genera-el-comportamiento)
@@ -13,8 +13,8 @@ Este archivo es el vocabulario común del skill y la profundidad de los bloques 
 6. [No linealidad, límites y emergencia](#6-no-linealidad-límites-y-emergencia)
 7. [Por qué los sistemas funcionan: resiliencia, autoorganización, jerarquía](#7-por-qué-los-sistemas-funcionan-resiliencia-autoorganización-jerarquía)
 8. [Racionalidad acotada](#8-racionalidad-acotada)
-9. [Bloque 4: levantar el comportamiento en el tiempo](#9-bloque-4-levantar-el-comportamiento-en-el-tiempo)
-10. [Bloque 5: construir la estructura](#10-bloque-5-construir-la-estructura)
+9. [El bloque `comportamiento`: levantar el comportamiento en el tiempo](#9-el-bloque-comportamiento-levantar-el-comportamiento-en-el-tiempo)
+10. [El bloque `estructura`: construir el mapa](#10-el-bloque-estructura-construir-el-mapa)
 
 ---
 
@@ -43,7 +43,7 @@ Las explicaciones de eventos son las dominantes en la cultura contemporánea, y 
 
 Cuando el usuario explique su problema en nivel de eventos, no lo corrijas. Devuélvele la misma historia un nivel más abajo y pregúntale si se reconoce. El movimiento es más convincente que la lección.
 
-El Iceberg de Baron agrega una cuarta capa debajo, los modelos mentales, que se trabaja en el bloque 6 (`frontera-y-perspectivas.md`).
+El Iceberg de Baron agrega una cuarta capa debajo, los modelos mentales, que se trabaja en el bloque `modelos-mentales` (`frontera-y-perspectivas.md`).
 
 ### Complejidad de detalle y complejidad dinámica
 
@@ -143,12 +143,12 @@ Meadows modela un concesionario de autos con tres retrasos realistas: de percepc
 
 La dueña, que es inteligente, decide reaccionar más rápido: acorta su percepción de cinco días a dos. **Las oscilaciones empeoran.** Acorta su tiempo de respuesta de tres días a dos. **Empeoran mucho más.** Lo que funciona es lo contrario: alargar la respuesta de tres a seis días amortigua las oscilaciones y el sistema encuentra su equilibrio.
 
-Meadows llama a esto **"alta palanca, dirección equivocada"**: alguien encuentra intuitivamente una palanca que de verdad tiene fuerza, y la empuja al revés. Es uno de los errores más caros que existen y hay que buscarlo activamente en el bloque 7.
+Meadows llama a esto **"alta palanca, dirección equivocada"**: alguien encuentra intuitivamente una palanca que de verdad tiene fuerza, y la empuja al revés. Es uno de los errores más caros que existen y hay que buscarlo activamente en el bloque `apalancamiento`.
 
 ### Reglas prácticas
 
 - Regla de Forrester para estimar: pregunta a todos en el sistema cuánto creen que dura el retraso, haz tu mejor estimación, y **multiplica por tres**.
-- "Toma dos aspirinas y espera": cuenta lo que ya pediste y todavía no llegó antes de pedir más. Del juego de la cerveza de Senge, donde la demanda del consumidor sube una sola vez y queda plana, y aun así todo el sistema entra en crisis por los retrasos.
+- "Toma dos aspirinas y espera": cuenta lo que ya pediste y todavía no llegó antes de pedir más. Del Beer Game de Senge, donde la demanda del consumidor sube una sola vez y queda plana, y aun así todo el sistema entra en crisis por los retrasos.
 - La información que entrega un ciclo **solo puede afectar el comportamiento futuro**. No puede corregir la conducta que produjo la retroalimentación actual. Por eso siempre habrá retraso.
 - Un ciclo balanceador que mantiene un stock **tiene que fijar su meta compensando los procesos de vaciado**. Si quieres 18 grados en la pieza, el termostato va un poco más arriba, porque el calor se escapa mientras el horno lo repone.
 
@@ -206,7 +206,7 @@ Senge llega al mismo lugar por otra puerta con su ley 11: **no hay culpa**. Tú 
 
 ---
 
-## 9. Bloque 4: levantar el comportamiento en el tiempo
+## 9. El bloque `comportamiento`: levantar el comportamiento en el tiempo
 
 Este bloque va **antes** de dibujar estructura. La primera de las quince pautas de Meadows es "toma el pulso del sistema": antes de perturbarlo de cualquier manera, mira cómo se comporta.
 
@@ -222,15 +222,15 @@ Qué hacer, en orden:
 
 ---
 
-## 10. Bloque 5: construir la estructura
+## 10. El bloque `estructura`: construir el mapa
 
 Con la historia en la mano, recién ahora se dibuja. La herramienta central es el Causal Loop Diagram (CLD), un mapa de relaciones de causa y efecto en círculo.
 
 Cómo se hace bien:
 
-1. **Acuerda la frontera primero.** Qué está dentro y qué fuera del mapa. Si no se hizo el bloque 2, hazlo mínimamente acá (`frontera-y-perspectivas.md`).
+1. **Acuerda la frontera primero.** Qué está dentro y qué fuera del mapa. Si no se hizo el bloque `frontera`, hazlo mínimamente acá (`frontera-y-perspectivas.md`).
 2. **Variables específicas y modificables.** "Carga de trabajo del estudiante", no "estudiantes". Cada variable tiene que poder subir y bajar.
-3. **Flechas de causalidad, no de correlación.** Cada flecha es una afirmación causal y se marca como dato verificado o como supuesto, igual que cualquier otra afirmación del entregable.
+3. **Flechas de causalidad, no de correlación.** Cada flecha va marcada (`investigacion.md`).
 4. **Signo en cada flecha.** Más (+) si las dos variables se mueven en la misma dirección, menos (-) si se mueven en direcciones opuestas.
 5. **Cierra los ciclos y etiquétalos.** R para reforzador, B para balanceador. Un mapa sin ciclos cerrados no es un CLD, es un diagrama de causas.
 6. **Marca los retrasos** sobre las flechas donde el efecto tarda. Al leer el diagrama en voz alta, agrega la palabra "eventualmente" al cruzar un retraso.
