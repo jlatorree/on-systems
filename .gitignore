@@ -1,0 +1,16 @@
+# Fuentes con derechos de autor: nunca se publican
+*.pdf
+*.epub
+
+# Workspace de evaluación: artefactos internos
+../on-systems-workspace/
+on-systems-workspace/
+evals/
+
+# Configuración local de agentes
+.claude/
+.agents/
+skills-lock.json
+
+# Sistema
+.DS_Store
